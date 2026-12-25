@@ -1,0 +1,13 @@
+variant,seed,call,boarded,wrong_presses,min_tip_cm,press_events,first_call_s,depth_mm,axis_force_N,door_99pct_s,max_xy_after_open_cm,inferences,end
+focus,1924188565,1,0,0,0.630973,1,35.83,4.5577,0.7133,36.84,0.1619,473,time_limit
+uniform,1015810602,0,0,0,2.426251,0,,,,,,473,time_limit
+focus,279994265,0,0,0,19.989172,0,,,,,,473,time_limit
+uniform,1390365790,0,0,0,1.362163,0,,,,,,473,time_limit
+focus,2141409663,0,0,0,19.778895,0,,,,,,473,time_limit
+uniform,664156961,0,0,0,2.208885,0,,,,,,473,time_limit
+focus,811604849,1,0,0,0.125449,75,20.555,4.5234,0.7113,21.56,1.0768,473,time_limit
+uniform,1664582650,0,0,0,3.355394,0,,,,,,473,time_limit
+focus,1784598288,1,0,0,0.06228,39,30.96,4.428,0.6912,31.96,0.8891,473,time_limit
+uniform,409935641,0,0,0,1.447878,0,,,,,,473,time_limit
+focus,704942287,0,0,0,2.065804,0,,,,,,473,time_limit
+uniform,2099826230,0,0,0,1.850024,0,,,,,,473,time_limit
