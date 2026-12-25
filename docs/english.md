@@ -1,12 +1,16 @@
 # Fine-tuning SmolVLA to press an elevator button
 
-[한국어](../README.md) · [33-second demo](../assets/demo.mp4) · [Download MP4](https://github.com/yr99032536-hue/go2-smolvla-elevator/releases/download/v1.1/demo.mp4) · [English subtitles](../assets/demo.en.srt) · [Training configuration](../data/recipe.json) · [All 12 trials](../data/trials.csv)
+[한국어](../README.md) · [Full SmolVLA trial](https://www.youtube.com/watch?v=54w66E6HGcE) · [33-second summary](../assets/demo.mp4) · [Download summary](https://github.com/yr99032536-hue/go2-smolvla-elevator/releases/download/v1.1/demo.mp4) · [English subtitles](../assets/demo.en.srt) · [Training configuration](../data/recipe.json) · [All 12 trials](../data/trials.csv)
 
 We distilled depth cues from a teacher that combines RGB and estimated depth into a SmolVLA student that uses RGB at inference. Both policies also receive robot state and a language instruction.
 
 A Unitree Go2 carrying a seven-motor SO-Arm has to approach the first-floor panel, press the up button, wait for the doors and enter. The policy receives front and wrist RGB, 16 state values and one instruction. It generates seven joint targets and three base velocity commands. A separate locomotion controller drives the legs.
 
-[![External view and wrist RGB during a successful simulated call](../assets/preview.gif)](../assets/demo.mp4)
+[![External view and wrist RGB during a successful simulated call](../assets/preview.gif)](https://www.youtube.com/watch?v=54w66E6HGcE)
+
+**[Watch the unedited Isaac Sim recording](https://www.youtube.com/watch?v=54w66E6HGcE)** · [Jump to the button press and door opening at 2:25](https://www.youtube.com/watch?v=54w66E6HGcE&t=145s)
+
+In this trial (seed `1924188565`), SmolVLA controlled the arm and commanded the base throughout the run. The gripper pressed the call button and the doors opened. The robot kept its arm extended and stayed outside.
 
 > Press the elevator call button on floor 1. Wait for the doors to open, enter the elevator, and stop inside.
 
