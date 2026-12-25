@@ -1,6 +1,6 @@
 # Go2 엘리베이터 버튼 조작을 위한 SmolVLA 깊이 증류
 
-**Go2 × SO-Arm · Depth Reasoning · Isaac Sim**　[English](docs/english.md) · [시연 영상](assets/demo.mp4) · [MP4 다운로드](https://github.com/yr99032536-hue/go2-smolvla-elevator/releases/download/v1.1/demo.mp4) · [영문 자막](assets/demo.en.srt) · [학습 방법](docs/training.md)
+**Go2 × SO-Arm · Depth Reasoning · Isaac Sim**　[English](docs/english.md) · [SmolVLA 평가 원본](https://www.youtube.com/watch?v=54w66E6HGcE) · [33초 요약본](assets/demo.mp4) · [요약본 다운로드](https://github.com/yr99032536-hue/go2-smolvla-elevator/releases/download/v1.1/demo.mp4) · [영문 자막](assets/demo.en.srt) · [학습 방법](docs/training.md)
 
 손목 카메라에서 그리퍼가 버튼과 겹쳐 보여도 손끝이 패널 앞에서 멈추면 버튼은 눌리지 않습니다. 손끝이 버튼에 닿고 버튼이 안으로 들어갈 때까지 팔을 더 뻗어야 합니다.
 
@@ -29,9 +29,11 @@
 
 ## Isaac Sim 실행 결과
 
-[![시뮬레이션에서 Go2에 장착한 팔이 호출 버튼을 누르는 외부 화면과 손목 카메라 영상](assets/preview.gif)](assets/demo.mp4)
+[![시뮬레이션에서 Go2에 장착한 팔이 호출 버튼을 누르는 외부 화면과 손목 카메라 영상](assets/preview.gif)](https://www.youtube.com/watch?v=54w66E6HGcE)
 
-[**33초 영상 보기**](assets/demo.mp4) · 00:12 그리퍼 접촉 · 00:15 문 열림 · 00:20 팔꿈치 명령 비교 · 00:26 학습 결과
+**[Isaac Sim 전체 녹화 원본](https://www.youtube.com/watch?v=54w66E6HGcE)** · [버튼을 누르고 문이 열리는 장면 · 2:25](https://www.youtube.com/watch?v=54w66E6HGcE&t=145s)
+
+이 회차(시드 `1924188565`)에서는 SmolVLA가 처음부터 끝까지 팔의 관절 목표와 몸체의 이동 속도를 정했습니다. 그리퍼로 호출 버튼을 눌러 문이 열렸고, Go2는 팔을 뻗은 채 승강기 밖에 머물렀습니다.
 
 버튼을 누르거나 몸체가 출발하는 구간을 더 자주 학습한 학생은 **6회 중 3회** 호출에 성공했습니다. 세 회차 모두 문이 열린 뒤 팔을 뻗은 채 멈췄습니다. 안정 탑승은 0회였습니다.
 
